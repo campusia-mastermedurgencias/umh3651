@@ -3088,7 +3088,7 @@ SIM.rcp = {pinta(box) {
     <div class="seg" role="group" aria-label="${esc(t('Añadir ritmo'))}">${ks.map(k => `<button type="button" data-rit="${k}">${esc(rt(R.ritmos[k]))}</button>`).join('')}</div>
     <div class="actions"><button class="btn btn-ghost btn-sm" type="button" id="rcpQuita">${esc(t('Quitar el último'))}</button><button class="btn btn-ghost btn-sm" type="button" id="rcpBorra">${ico('refresh')}${esc(t('Empezar de nuevo'))}</button></div>
     <div class="fa-via" aria-live="polite"><ol>${Sm.seq.length ? Sm.seq.map((k, i) => `<li><span>${esc(t('Ciclo {0}', i + 1))} · ${esc(rt(R.ritmos[k]))}</span><b>${esc(rt(R.acciones[claveAccion(ac[i])]))}</b></li>`).join('') : `<li>${esc(t('Sin ciclos todavía.'))}</li>`}</ol></div>
-    ${lectura([[t('Descargas'), ac.filter(a => a.descarga).length], [t('Adrenalina'), ac.filter(a => a.adrenalina).length + ' mg'], [t('Amiodarona'), ac.reduce((s, a) => s + (a.amiodarona || 0), 0) + ' mg']])}
+    ${lectura([[t('Descargas'), ac.filter(a => a.choque).length], [t('Adrenalina'), ac.filter(a => a.adrenalina).length + ' mg'], [t('Amiodarona'), ac.reduce((s, a) => s + (a.amio || 0), 0) + ' mg']])}
     <p class="help">${esc(t('Algoritmo del ERC 2021 (Soar et al., 2021), simplificado: no recoge la vía aérea, la capnografía ni las causas reversibles (4 H y 4 T), que se buscan en todos los ciclos.'))}</p>`;
   const repinta = foco => { experimento('rcp'); pintaSim('rcp'); const q = $('sim-rcp').querySelector(foco); if (q) q.focus(); };
   box.querySelectorAll('[data-rit]').forEach(b => b.onclick = () => { if (Sm.seq.length >= 10) return toast(t('Máximo 10 ciclos.')); Sm.seq = [...Sm.seq, b.dataset.rit]; repinta(`[data-rit="${b.dataset.rit}"]`); });
