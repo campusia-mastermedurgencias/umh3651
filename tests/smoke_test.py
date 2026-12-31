@@ -42,6 +42,7 @@ async def main():
                 await p.click(S + '[data-k=vi][data-v=reducida]'); check('contractilidad reducida → cardiogénico', 'Cardiogénico' in await p.inner_text('#shOut'))
             elif l == 'rcp':
                 await p.click(S + '[data-rit=fv]'); tx = await p.inner_text(S + '.fa-via'); check('tercera FV → descarga, adrenalina y amiodarona 300', 'amiodarona 300 mg' in tx and 'Ciclo 3' in tx, tx)
+                rd = await p.evaluate("[...document.querySelectorAll('#sim-rcp .fa-read b')].map(b=>b.textContent).join('|')"); check('contadores: 3 descargas, 1 mg de adrenalina y 300 mg de amiodarona', rd == '3|1 mg|300 mg', rd)
                 await p.click('#rcpBorra'); await p.click(S + '[data-rit=asis]'); check('asistolia → adrenalina cuanto antes', 'Adrenalina 1 mg y RCP' in await p.inner_text(S + '.fa-via'))
             elif l == 'endocrino':
                 check('glucosa 420, pH 7,15 y bicarbonato 12 → cetoacidosis moderada', 'moderada' in await p.inner_text(S + '.fa-via-fin'))
