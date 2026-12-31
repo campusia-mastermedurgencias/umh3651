@@ -1,0 +1,83 @@
+{
+  "slug": "umh3651",
+  "name": "umh3651",
+  "tagline": "Urgencias médicas en el área de urgencia hospitalaria II (UMH 3651)",
+  "description": "Seis laboratorios interactivos y un simulacro de examen: gasometría con anión gap y Winter, PaO2/FiO2 y volumen protector, perfiles del shock, algoritmo de soporte vital del ERC, cetoacidosis y estado hiperosmolar, y nomograma del paracetamol. Máster en Medicina de Urgencias-Emergencias de la UMH.",
+  "eyebrow": "UMH 3651 · Máster Universitario en Medicina de Urgencias-Emergencias",
+  "h1": "Del gasómetro *al algoritmo*",
+  "lede": "Seis laboratorios y un simulacro de examen.",
+  "logo_icon": "flask",
+  "ia": true,
+  "lang": "es",
+  "langs": [
+    "es",
+    "en",
+    "pt"
+  ],
+  "modules": [
+    "00-utils",
+    "10-persist",
+    "20-providers",
+    "30-verify",
+    "60-nav",
+    "65-i18n",
+    "70-report"
+  ],
+  "app_js": [
+    "curriculum.js",
+    "labs.js",
+    "nucleo.js",
+    "retos.js",
+    "app.js"
+  ],
+  "i18n": {
+    "en": {
+      "title": "umh3651 · Medical emergencies in the hospital emergency department II"
+    },
+    "pt": {
+      "title": "umh3651 · Urgências médicas na área de urgência hospitalar II"
+    }
+  },
+  "authors": [
+    {
+      "name": "Fernando Borrás Rocher",
+      "orcid": "0000-0002-5519-4573",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "José Manuel Ramos Rincón",
+      "orcid": "0000-0002-6501-9867",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "María Matilde González Tejera",
+      "orcid": "",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "María Ángeles Carbonell Torregrosa",
+      "orcid": "0000-0002-4418-8442",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Adriana Gil Rodrigo",
+      "orcid": "",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "María Elena Díaz Fernández",
+      "orcid": "",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Pablo Marco Rico",
+      "orcid": "0000-0002-7971-6591",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Pedro Llorens Soriano",
+      "orcid": "0000-0002-9291-7179",
+      "affiliation": "Universidad Miguel Hernández de Elche (profesorado externo)"
+    }
+  ]
+}
